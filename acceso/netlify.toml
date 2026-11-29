@@ -1,0 +1,5 @@
+# Proyecto de Netlify solo para el inicio de sesión del panel (/admin) de la web.
+[build]
+  publish = "public"
+  command = "echo sin compilación"
+  functions = "netlify/functions"
