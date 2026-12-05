@@ -1,15 +1,18 @@
 ---
 publicado: false
-title: 14 nov · Retiro carismático de sanación en el Nombre de Jesús Señor
+title: 12 de Diciembre 2026 · Retiro carismático de sanación en el Nombre de Jesús Señor
 image: /img/retiro-ministerio-de-la-alegria.jpg
-resumen: En el nombre de Jesús, te invitamos a participar en el próximo Retiro Carismático este sábado 14 de noviembre de 2026. Invita a tus familiares y amigos a disfrutar de la Misericordia sanadora del poder del nombre de Jesús.
+resumen: |-
+  En el nombre de Jesús, te invitamos a participar en el próximo retiro carismático este sábado  12 de diciembre  de 2026.
+
+  Invita a tus familiares y amigos a disfrutar de la Misericordia sanadora del poder del nombre de Jesús.
 bloques:
   - imagen: ''
     posicion: centro
-    cabecera: Retiro carismático de sanación en el Nombre de Jesús Señor
+    cabecera: RETIRO CARISMÁTICO DE SANACIÓN EN EL NOMBRE DE JESÚS SEÑOR
     texto: |-
       - **Tema:** Ministerio de la Alegría en el Espíritu Santo.
-      - **Cuándo:** sábado 14 de noviembre de 2026.
+      - **Cuándo:** sábado 12 de Dicembre de 2026.
       - **Dónde:** [Iglesia San Juan de la Cruz (Carmelitas Descalzos)](https://maps.google.com/?q=Calle+de+Arturo+Soria+271+28033+Madrid). C. de Arturo Soria, 271, 28033 Madrid.
 
       **Cómo llegar:**
@@ -65,7 +68,7 @@ bloques:
       **Esta es nuestra dirección de correo electrónico. Escríbenos si lo necesitas.**
 
       **[asociacionpanyagua@gmail.com](mailto:asociacionpanyagua@gmail.com)**
-  - imagen: ''
+  - imagen: /img/subidas/logo Asociacion Pan y Agua.png
     posicion: centro
     cabecera: Colaborar con la Asociación Pan y Agua
     texto: |-
