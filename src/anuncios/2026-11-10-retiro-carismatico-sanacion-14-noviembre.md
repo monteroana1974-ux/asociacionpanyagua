@@ -25,8 +25,8 @@ bloques:
     posicion: centro
     cabecera: Horario del retiro
     texto: |-
-      | Hora | |
-      |---|---|
+      | Hora |  |
+      | --- | --- |
       | 9:30 | Llegada, acogida, invocación al Espíritu Santo y alabanza. |
       | 10:20 | Charla: *Alegría y Sanación* (Lucas 1,39-45). |
       | 11:00 | Santa Misa. |
@@ -39,7 +39,7 @@ bloques:
       | 17:30 | Adoración a Jesús en el Santísimo Sacramento del Altar en silencio + Confesión y testimonios. |
       | 18:15 | Fin del retiro. |
 
-      **Sobre la comida:** el asistente al retiro tendrá la libertad, para comer, de salir a los alrededores, ir a casa o a cualquier restaurante cercano según se haya decidido en cada caso particular. La Asociación no se encarga de la reserva de restaurantes. No hay comedor en la parroquia, así que solo se podrá tomar un bocadillo o algo sencillo en la zona del jardín adyacente.
+      **Sobre la comida:** a la hora de comer, el asistente al retiro tendrá la libertad de salir a los alrededores, ir a casa o a cualquier restaurante cercano según se haya decidido en cada caso particular. La Asociación no se encarga de la reserva de restaurantes. No hay comedor en la parroquia, así que solo se podrá tomar un bocadillo o algo sencillo en la zona del jardín adyacente.
   - imagen: /img/icono-telefono.png
     posicion: izquierda
     cabecera: Métodos de contacto
