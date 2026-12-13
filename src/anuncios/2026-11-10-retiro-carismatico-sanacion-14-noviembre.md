@@ -1,5 +1,5 @@
 ---
-publicado: true
+publicado: false
 title: 12 de Diciembre 2026 · Retiro carismático de sanación en el Nombre de Jesús Señor
 image: /img/retiro-ministerio-de-la-alegria.jpg
 resumen: |-
